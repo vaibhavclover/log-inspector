@@ -1,0 +1,3 @@
+- `src/` — application source code
+- `tests/` — unit tests
+- `docs/` — documentation
